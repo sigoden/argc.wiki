@@ -1,5 +1,3 @@
-# Is eval safe
-
 ## Why use eval?
 
 Create a demo.sh
