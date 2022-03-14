@@ -34,4 +34,4 @@ argc_opt1=\`pwd\`
 $ argc -e demo.sh --opt1 '$HOME'
 argc_opt1=\$HOME
 ```
-If your found any inputs broken, file a [issue](https://github.com/sigoden/argc/issues/new) it.
+If your found any inputs broken, file a [issue](https://github.com/sigoden/argc/issues/new).
