@@ -153,6 +153,8 @@ baz
 
 ## default task
 
+If the task name is not specified when calling, the `main` function is executed by default.
+
 ```sh
 # @cmd
 foo() {
