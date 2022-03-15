@@ -1,8 +1,6 @@
-[Argc](https://github.com/sigoden/argc) is sh/bash parameters parsing tool.
+with argc, shell can be used as task runner.
 
-Argc extracts cli's options and subcommands information from the script comments, parses the cli parameters into shell variables if there are no errors, otherwise it outputs help text or error prompts.
-
-## task is just fn
+## function is task
 
 ```sh
 # @cmd Build project
