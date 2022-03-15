@@ -1,4 +1,4 @@
-with argc, shell can be used as command runner.
+with argc, shell can be used as task runner.
 
 ## function is task
 
